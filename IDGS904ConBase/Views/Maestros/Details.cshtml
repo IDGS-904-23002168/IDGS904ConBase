@@ -1,0 +1,43 @@
+﻿@model IDGS904ConBase.Models.Maestro
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Maestro</h4>
+    <hr />
+
+    <dl class="dl-horizontal">
+
+        <dt>Id</dt>
+        <dd>@Html.DisplayFor(model => model.Id)</dd>
+
+        <dt>Nombre</dt>
+        <dd>@Html.DisplayFor(model => model.Nombre)</dd>
+
+        <dt>Apellido Paterno</dt>
+        <dd>@Html.DisplayFor(model => model.Apaterno)</dd>
+
+        <dt>Apellido Materno</dt>
+        <dd>@Html.DisplayFor(model => model.Amaterno)</dd>
+
+        <dt>Edad</dt>
+        <dd>@Html.DisplayFor(model => model.Edad)</dd>
+
+        <dt>Correo</dt>
+        <dd>@Html.DisplayFor(model => model.Correo)</dd>
+
+        <dt>Carrera</dt>
+        <dd>@Html.DisplayFor(model => model.Carrera)</dd>
+
+    </dl>
+</div>
+
+<p>
+    @Html.ActionLink("Editar", "Edit",
+        new { id = Model.Id }) |
+    @Html.ActionLink("Regresar", "Index")
+</p>
